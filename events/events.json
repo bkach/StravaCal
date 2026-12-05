@@ -70,16 +70,6 @@
     "organizer": "Andy Dingley"
   },
   {
-    "id": 3550931281748006508,
-    "title": "5k keep it going",
-    "start": "2026-12-14T18:30:00Z",
-    "end": "2026-12-14T19:30:00Z",
-    "description": "Meet at the bus stop at the top of Barnard’s Green.\nThis is a 5k run aimed at our recent TF runners or anyone who is maybe returning from injury or would like to start the week with a 5k run in about 40 to 45 minutes.\nNo one left behind. \nAny questions Sarah [Phone Number Redacted]",
-    "url": "https://www.strava.com/clubs/208705/group_events/3550931281748006508",
-    "location": "1 Court Road Malvern England WR14 3BS United Kingdom",
-    "organizer": "Sarah Fowkes"
-  },
-  {
     "id": 3557716261473862558,
     "title": "Christmas reindeer Strava art and food bank run",
     "start": "2026-12-14T18:30:00Z",
@@ -88,6 +78,16 @@
     "url": "https://www.strava.com/clubs/208705/group_events/3557716261473862558",
     "location": "43 Pickersleigh Avenue Malvern England WR14 2LP United Kingdom",
     "organizer": "Lily Price"
+  },
+  {
+    "id": 3550931281748006508,
+    "title": "5k keep it going",
+    "start": "2026-12-14T18:30:00Z",
+    "end": "2026-12-14T19:30:00Z",
+    "description": "Meet at the bus stop at the top of Barnard’s Green.\nThis is a 5k run aimed at our recent TF runners or anyone who is maybe returning from injury or would like to start the week with a 5k run in about 40 to 45 minutes.\nNo one left behind. \nAny questions Sarah [Phone Number Redacted]",
+    "url": "https://www.strava.com/clubs/208705/group_events/3550931281748006508",
+    "location": "1 Court Road Malvern England WR14 3BS United Kingdom",
+    "organizer": "Sarah Fowkes"
   },
   {
     "id": 3543303741868604430,
@@ -128,6 +128,16 @@
     "url": "https://www.strava.com/clubs/208705/group_events/3563864478318608246",
     "location": "Malvern Hills, England, United Kingdom",
     "organizer": "Sarah Fowkes"
+  },
+  {
+    "id": 3564063350169646790,
+    "title": "TT10k - Bluebell getting us back in 50-60 mins ish",
+    "start": "2026-12-10T19:00:00Z",
+    "end": "2026-12-10T20:00:00Z",
+    "description": "Thirsty Thursday 10k in about 50-60 ISH minutes. High brow, low quality Sim Buzzard led run. expect Xmas lights, facts and misinformation.\n\nLiRF: Sim Buzzard [Phone Number Redacted]",
+    "url": "https://www.strava.com/clubs/208705/group_events/3564063350169646790",
+    "location": "Blue Bell Inn Car Park",
+    "organizer": "Sim Buzzard"
   },
   {
     "id": 3563677046663858038,

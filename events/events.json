@@ -150,16 +150,6 @@
     "organizer": "Andy Dingley"
   },
   {
-    "id": 3550931281748006508,
-    "title": "5k keep it going",
-    "start": "2026-12-14T18:30:00Z",
-    "end": "2026-12-14T19:30:00Z",
-    "description": "Meet at the bus stop at the top of Barnard’s Green.\nThis is a 5k run aimed at our recent TF runners or anyone who is maybe returning from injury or would like to start the week with a 5k run in about 40 to 45 minutes.\nNo one left behind. \nAny questions Sarah [Phone Number Redacted]",
-    "url": "https://www.strava.com/clubs/208705/group_events/3550931281748006508",
-    "location": "1 Court Road Malvern England WR14 3BS United Kingdom",
-    "organizer": "Sarah Fowkes"
-  },
-  {
     "id": 3557716261473862558,
     "title": "Christmas reindeer Strava art and food bank run",
     "start": "2026-12-14T18:30:00Z",
@@ -168,6 +158,16 @@
     "url": "https://www.strava.com/clubs/208705/group_events/3557716261473862558",
     "location": "43 Pickersleigh Avenue Malvern England WR14 2LP United Kingdom",
     "organizer": "Lily Price"
+  },
+  {
+    "id": 3550931281748006508,
+    "title": "5k keep it going",
+    "start": "2026-12-14T18:30:00Z",
+    "end": "2026-12-14T19:30:00Z",
+    "description": "Meet at the bus stop at the top of Barnard’s Green.\nThis is a 5k run aimed at our recent TF runners or anyone who is maybe returning from injury or would like to start the week with a 5k run in about 40 to 45 minutes.\nNo one left behind. \nAny questions Sarah [Phone Number Redacted]",
+    "url": "https://www.strava.com/clubs/208705/group_events/3550931281748006508",
+    "location": "1 Court Road Malvern England WR14 3BS United Kingdom",
+    "organizer": "Sarah Fowkes"
   },
   {
     "id": 3543303741868604430,
@@ -258,6 +258,16 @@
     "url": "https://www.strava.com/clubs/208705/group_events/3564314970017630580",
     "location": "Thirlstane Road",
     "organizer": "Andrew Kenchington"
+  },
+  {
+    "id": 3564764915573893184,
+    "title": "Round the Ramparts",
+    "start": "2026-12-09T18:00:00Z",
+    "end": "2026-12-09T19:00:00Z",
+    "description": "Taking over from Andy Dingley for this one, so I hope not to disappoint!\n\nThis is an 11km trail run along the British Camp and around the ramparts. \nHeadtorch and trail shoes required, high-vis recommended. \n\nPace: 6:30 to 7:15 mins/km\n\nMeeting point: Wyche Cutting bus stop\n\nLiRF: Joe ([Phone Number Redacted])",
+    "url": "https://www.strava.com/clubs/208705/group_events/3564764915573893184",
+    "location": "Colwall, England, United Kingdom",
+    "organizer": "Joe de la Mata"
   },
   {
     "id": 3546904073023710316,

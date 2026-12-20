@@ -130,6 +130,16 @@
     "organizer": "Hannah Thompson"
   },
   {
+    "id": 3569656274408845430,
+    "title": "Malvern to Birmingham Canal Canter (40 miles in about 7 hours) Various exit points on route",
+    "start": "2026-12-30T07:00:00Z",
+    "end": "2026-12-30T08:00:00Z",
+    "description": "Long run to Brum on the canal. Options to drop off at Worcester, Droitwich, Bromsgrove and University (or join at these points). A long plod with snacks and train ride home.\n\nPlease come fully prepared with food, drink and appropriate clothing.\n\nLiRF: Sim Buzzard [Phone Number Redacted]",
+    "url": "https://www.strava.com/clubs/208705/group_events/3569656274408845430",
+    "location": "Great Malvern Station",
+    "organizer": "Sim Buzzard"
+  },
+  {
     "id": 3487000889107308686,
     "title": "Tuesday 10",
     "start": "2026-12-29T09:30:00Z",
@@ -138,6 +148,16 @@
     "url": "https://www.strava.com/clubs/208705/group_events/3487000889107308686",
     "location": "1–3 High Street Ledbury England HR8 United Kingdom",
     "organizer": "Julie Slack"
+  },
+  {
+    "id": 3546163208437038188,
+    "title": "Sunday Hills",
+    "start": "2026-12-27T08:00:00Z",
+    "end": "2026-12-27T09:00:00Z",
+    "description": "Starting at Rosebank Gardens - Intermediate run - around 16km.  Route will vary, there'll be hills. Andy [Phone Number Redacted]",
+    "url": "https://www.strava.com/clubs/208705/group_events/3546163208437038188",
+    "location": "Rosebank Gardens, Wells Road Malvern England WR14 4RQ United Kingdom",
+    "organizer": "Andy Dingley"
   },
   {
     "id": 3486320846511681912,
@@ -168,6 +188,16 @@
     "url": "https://www.strava.com/clubs/208705/group_events/3568636110255268832",
     "location": "Thirlstane Road",
     "organizer": "Andrew Kenchington"
+  },
+  {
+    "id": 3569656880852068324,
+    "title": "LBCB - Greggs Breakfast Special 10k in about 55 mins.",
+    "start": "2026-12-23T06:30:00Z",
+    "end": "2026-12-23T07:30:00Z",
+    "description": "10k tootle followed by a Greggs breakfast. Route TBC but a steady 55-60 minute run.\n\nHeadtorch and hi Viz as still dark.\n\nLiRF: Sim Buzzard [Phone Number Redacted]",
+    "url": "https://www.strava.com/clubs/208705/group_events/3569656880852068324",
+    "location": "Greggs",
+    "organizer": "Sim Buzzard"
   },
   {
     "id": 3546904073023710316,
@@ -208,15 +238,5 @@
     "url": "https://www.strava.com/clubs/208705/group_events/3557466633286157868",
     "location": "Victoria Park",
     "organizer": "Robyn Hall"
-  },
-  {
-    "id": 3546163208437038188,
-    "title": "Sunday Hills",
-    "start": "2026-12-20T08:00:00Z",
-    "end": "2026-12-20T09:00:00Z",
-    "description": "Starting at Rosebank Gardens - Intermediate run - around 16km.  Route will vary, there'll be hills. Andy [Phone Number Redacted]",
-    "url": "https://www.strava.com/clubs/208705/group_events/3546163208437038188",
-    "location": "Rosebank Gardens, Wells Road Malvern England WR14 4RQ United Kingdom",
-    "organizer": "Andy Dingley"
   }
 ]

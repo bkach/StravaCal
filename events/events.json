@@ -150,6 +150,16 @@
     "organizer": "Hannah Thompson"
   },
   {
+    "id": 3455162324584765606,
+    "title": "Round The Ramparts",
+    "start": "2026-12-30T18:00:00Z",
+    "end": "2026-12-30T19:00:00Z",
+    "description": "Starting at Wyhe Cutting Bus Stop.  This is an 11km run along to British Camp and around the ramparts.  Headtorch required.  All trail - so trail shoes preferable especially in wet conditions. 6:30 - 7:15 mins per km roughly",
+    "url": "https://www.strava.com/clubs/208705/group_events/3455162324584765606",
+    "location": "Trenython, Jubilee Drive Malvern England WR13 6DQ United Kingdom",
+    "organizer": "Andy Dingley"
+  },
+  {
     "id": 3569656274408845430,
     "title": "Malvern to Birmingham Canal Canter (40 miles in about 7 hours) Various exit points on route",
     "start": "2026-12-30T07:00:00Z",
@@ -188,25 +198,5 @@
     "url": "https://www.strava.com/clubs/208705/group_events/3546163208437038188",
     "location": "Rosebank Gardens, Wells Road Malvern England WR14 4RQ United Kingdom",
     "organizer": "Andy Dingley"
-  },
-  {
-    "id": 3455162324584765606,
-    "title": "Round The Ramparts",
-    "start": "2026-12-23T18:00:00Z",
-    "end": "2026-12-23T19:00:00Z",
-    "description": "Starting at Wyhe Cutting Bus Stop.  This is an 11km run along to British Camp and around the ramparts.  Headtorch required.  All trail - so trail shoes preferable especially in wet conditions. 6:30 - 7:15 mins per km roughly",
-    "url": "https://www.strava.com/clubs/208705/group_events/3455162324584765606",
-    "location": "Trenython, Jubilee Drive Malvern England WR13 6DQ United Kingdom",
-    "organizer": "Andy Dingley"
-  },
-  {
-    "id": 3568636110255268832,
-    "title": "Buzzards cross country course recce",
-    "start": "2026-12-23T09:15:00Z",
-    "end": "2026-12-23T10:15:00Z",
-    "description": "Meet at gate onto common off Thirlstane Road just up from railway bridge. We'll do a lap around the course to be used for the league race on 10th January. So this will be useful if your racing the league or marshaling. We'll keep regrouping around the lap so no-one left behind. 1 lap is 3 miles - we can add on further distance/another lap if people want. Trail shoes needed. Andy K [Phone Number Redacted]",
-    "url": "https://www.strava.com/clubs/208705/group_events/3568636110255268832",
-    "location": "Thirlstane Road",
-    "organizer": "Andrew Kenchington"
   }
 ]

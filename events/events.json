@@ -130,6 +130,16 @@
     "organizer": "Julie Slack"
   },
   {
+    "id": 3546163208437038188,
+    "title": "Sunday Hills",
+    "start": "2027-01-03T08:00:00Z",
+    "end": "2027-01-03T09:00:00Z",
+    "description": "Starting at Rosebank Gardens - Intermediate run - around 16km.  Route will vary, there'll be hills. Andy [Phone Number Redacted]",
+    "url": "https://www.strava.com/clubs/208705/group_events/3546163208437038188",
+    "location": "Rosebank Gardens, Wells Road Malvern England WR14 4RQ United Kingdom",
+    "organizer": "Andy Dingley"
+  },
+  {
     "id": 3445052171608238340,
     "title": "Rise \u0026 Run",
     "start": "2027-01-01T07:45:00Z",
@@ -188,15 +198,5 @@
     "url": "https://www.strava.com/clubs/208705/group_events/3487000889107308686",
     "location": "1–3 High Street Ledbury England HR8 United Kingdom",
     "organizer": "Julie Slack"
-  },
-  {
-    "id": 3546163208437038188,
-    "title": "Sunday Hills",
-    "start": "2026-12-27T08:00:00Z",
-    "end": "2026-12-27T09:00:00Z",
-    "description": "Starting at Rosebank Gardens - Intermediate run - around 16km.  Route will vary, there'll be hills. Andy [Phone Number Redacted]",
-    "url": "https://www.strava.com/clubs/208705/group_events/3546163208437038188",
-    "location": "Rosebank Gardens, Wells Road Malvern England WR14 4RQ United Kingdom",
-    "organizer": "Andy Dingley"
   }
 ]

@@ -140,6 +140,16 @@
     "organizer": "Julie Slack"
   },
   {
+    "id": 3455162324584765606,
+    "title": "Round The Ramparts",
+    "start": "2027-01-06T15:00:00Z",
+    "end": "2027-01-06T16:00:00Z",
+    "description": "Starting at Wyhe Cutting Bus Stop.  This is an 11km run along to British Camp and around the ramparts.  Headtorch required.  All trail - so trail shoes preferable especially in wet conditions. 6:30 - 7:15 mins per km roughly",
+    "url": "https://www.strava.com/clubs/208705/group_events/3455162324584765606",
+    "location": "Trenython, Jubilee Drive Malvern England WR13 6DQ United Kingdom",
+    "organizer": "Andy Dingley"
+  },
+  {
     "id": 3546904073023710316,
     "title": "The Sugar Rush",
     "start": "2027-01-05T19:30:00Z",
@@ -180,6 +190,16 @@
     "organizer": "Hannah Thompson"
   },
   {
+    "id": 3573401181077823508,
+    "title": "XC recce",
+    "start": "2026-12-31T10:00:00Z",
+    "end": "2026-12-31T11:00:00Z",
+    "description": "Another opportunity to try out a lap of the XC route. \n\nOff road shoes recommended!\n\nLiRF: Martin Thomas [Phone Number Redacted]",
+    "url": "https://www.strava.com/clubs/208705/group_events/3573401181077823508",
+    "location": "Thirlstane Road Malvern England WR14 United Kingdom",
+    "organizer": "Martin Thomas"
+  },
+  {
     "id": 3564574869904685942,
     "title": "NYE Sunrise Run",
     "start": "2026-12-31T07:45:00Z",
@@ -188,15 +208,5 @@
     "url": "https://www.strava.com/clubs/208705/group_events/3564574869904685942",
     "location": "Colwall, England, United Kingdom",
     "organizer": "Hannah Thompson"
-  },
-  {
-    "id": 3455162324584765606,
-    "title": "Round The Ramparts",
-    "start": "2026-12-30T15:00:00Z",
-    "end": "2026-12-30T16:00:00Z",
-    "description": "Starting at Wyhe Cutting Bus Stop.  This is an 11km run along to British Camp and around the ramparts.  Headtorch required.  All trail - so trail shoes preferable especially in wet conditions. 6:30 - 7:15 mins per km roughly",
-    "url": "https://www.strava.com/clubs/208705/group_events/3455162324584765606",
-    "location": "Trenython, Jubilee Drive Malvern England WR13 6DQ United Kingdom",
-    "organizer": "Andy Dingley"
   }
 ]

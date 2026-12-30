@@ -23,47 +23,23 @@ TZNAME:GMT
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:3569656274408845430@strava.com
-DTSTART;TZID=Europe/London:20261230T070000
-DTEND;TZID=Europe/London:20261230T080000
-DTSTAMP:20261230T025138Z
-SUMMARY:Malvern to Birmingham Canal Canter (40 miles in about 7 hours) Various exit points on route
-DESCRIPTION:Leader: Sim Buzzard\n\nLong run to Brum on the canal. Options t
- o drop off at Worcester\, Droitwich\, Bromsgrove and University (or join at
-  these points). A long plod with snacks and train ride home.\n\nPlease come
-  fully prepared with food\, drink and appropriate clothing.\n\nLiRF: Sim Bu
- zzard [Phone Number Redacted]\n\nView on Strava: https://www.strava.com/clu
- bs/208705/group_events/3569656274408845430\n\nSynced from Strava Club 20870
- 5 on Wed\, 30 Dec @ 2:51 AM
-X-ALT-DESC;FMTTYPE=text/html:Leader: Sim BuzzardLong run to Brum on the can
- al. Options to drop off at Worcester\, Droitwich\, Bromsgrove and Universit
- y (or join at these points). A long plod with snacks and train ride home.Pl
- ease come fully prepared with food\, drink and appropriate clothing.LiRF: S
- im Buzzard [Phone Number Redacted]View on Strava: https://www.strava.com/cl
- ubs/208705/group_events/3569656274408845430Synced from Strava Club 208705 o
- n: Wed\, 30 Dec @ 2:51 AM
-LOCATION:Great Malvern Station
-URL:https://www.strava.com/clubs/208705/group_events/3569656274408845430
-CATEGORIES:Running,Club Event
-END:VEVENT
-BEGIN:VEVENT
 UID:3455162324584765606@strava.com
 DTSTART;TZID=Europe/London:20261230T150000
 DTEND;TZID=Europe/London:20261230T160000
-DTSTAMP:20261230T025138Z
+DTSTAMP:20261230T100139Z
 SUMMARY:Round The Ramparts
 DESCRIPTION:Leader: Andy Dingley\n\nStarting at Wyhe Cutting Bus Stop.  Thi
  s is an 11km run along to British Camp and around the ramparts.  Headtorch 
  required.  All trail - so trail shoes preferable especially in wet conditio
  ns. 6:30 - 7:15 mins per km roughly\n\nView on Strava: https://www.strava.c
  om/clubs/208705/group_events/3455162324584765606\n\nSynced from Strava Club
-  208705 on Wed\, 30 Dec @ 2:51 AM
+  208705 on Wed\, 30 Dec @ 10:01 AM
 X-ALT-DESC;FMTTYPE=text/html:Leader: Andy DingleyStarting at Wyhe Cutting B
  us Stop.  This is an 11km run along to British Camp and around the ramparts
  .  Headtorch required.  All trail - so trail shoes preferable especially in
   wet conditions. 6:30 - 7:15 mins per km roughlyView on Strava: https://www
  .strava.com/clubs/208705/group_events/3455162324584765606Synced from Strava
-  Club 208705 on: Wed\, 30 Dec @ 2:51 AM
+  Club 208705 on: Wed\, 30 Dec @ 10:01 AM
 LOCATION:Trenython\, Jubilee Drive Malvern England WR13 6DQ United Kingdom
 URL:https://www.strava.com/clubs/208705/group_events/3455162324584765606
 CATEGORIES:Running,Club Event
@@ -72,7 +48,7 @@ BEGIN:VEVENT
 UID:3564574869904685942@strava.com
 DTSTART;TZID=Europe/London:20261231T074500
 DTEND;TZID=Europe/London:20261231T084500
-DTSTAMP:20261230T025138Z
+DTSTAMP:20261230T100139Z
 SUMMARY:NYE Sunrise Run
 DESCRIPTION:Leader: Hannah Thompson\n\n**NYE Sunrise Run**\n\n🎉 Join me 
  for a special edition of Rise & Run©️ on New Years Eve to catch the last
@@ -83,7 +59,7 @@ DESCRIPTION:Leader: Hannah Thompson\n\n**NYE Sunrise Run**\n\n🎉 Join me
  rt of the run.\n\n* sunrise not guaranteed!\n\nPlease remember to click out
   if you can no longer make it.\n\nHannah\n[Phone Number Redacted]\n\nView o
  n Strava: https://www.strava.com/clubs/208705/group_events/3564574869904685
- 942\n\nSynced from Strava Club 208705 on Wed\, 30 Dec @ 2:51 AM
+ 942\n\nSynced from Strava Club 208705 on Wed\, 30 Dec @ 10:01 AM
 X-ALT-DESC;FMTTYPE=text/html:Leader: Hannah Thompson**NYE Sunrise Run**🎉
   Join me for a special edition of Rise & Run©️ on New Years Eve to catch
   the last sunrise* of 2026!📍 Meeting point: Wyche Cutting bus stop📏 D
@@ -93,7 +69,7 @@ X-ALT-DESC;FMTTYPE=text/html:Leader: Hannah Thompson**NYE Sunrise Run**🎉
  un.* sunrise not guaranteed!Please remember to click out if you can no long
  er make it.Hannah[Phone Number Redacted]View on Strava: https://www.strava.
  com/clubs/208705/group_events/3564574869904685942Synced from Strava Club 20
- 8705 on: Wed\, 30 Dec @ 2:51 AM
+ 8705 on: Wed\, 30 Dec @ 10:01 AM
 LOCATION:Colwall\, England\, United Kingdom
 URL:https://www.strava.com/clubs/208705/group_events/3564574869904685942
 CATEGORIES:Running,Club Event
@@ -102,7 +78,7 @@ BEGIN:VEVENT
 UID:3445052171608238340@strava.com
 DTSTART;TZID=Europe/London:20270101T074500
 DTEND;TZID=Europe/London:20270101T084500
-DTSTAMP:20261230T025138Z
+DTSTAMP:20261230T100139Z
 SUMMARY:Rise & Run
 DESCRIPTION:Leader: Hannah Thompson\n\n**Rise & Run**\n\nA slightly later s
  tart for New Years Day! We’ll head up to the beacon and aim to be there f
@@ -114,7 +90,7 @@ DESCRIPTION:Leader: Hannah Thompson\n\n**Rise & Run**\n\nA slightly later s
  ase remember a head torch.\n\nPlease remember to click out if you can no lo
  nger make it.\n\nHannah\n[Phone Number Redacted]\n\nView on Strava: https:/
  /www.strava.com/clubs/208705/group_events/3445052171608238340\n\nSynced fro
- m Strava Club 208705 on Wed\, 30 Dec @ 2:51 AM
+ m Strava Club 208705 on Wed\, 30 Dec @ 10:01 AM
 X-ALT-DESC;FMTTYPE=text/html:Leader: Hannah Thompson**Rise & Run**A slightl
  y later start for New Years Day! We’ll head up to the beacon and aim to b
  e there for sunrise.Weekly run of approximately 5km on the hills to start y
@@ -125,7 +101,7 @@ X-ALT-DESC;FMTTYPE=text/html:Leader: Hannah Thompson**Rise & Run**A slightl
  head torch.Please remember to click out if you can no longer make it.Hannah
  [Phone Number Redacted]View on Strava: https://www.strava.com/clubs/208705/
  group_events/3445052171608238340Synced from Strava Club 208705 on: Wed\, 30
-  Dec @ 2:51 AM
+  Dec @ 10:01 AM
 LOCATION:Rosebank Gardens\, Wells Road Malvern England WR14 4RQ United Kingdom
 URL:https://www.strava.com/clubs/208705/group_events/3445052171608238340
 CATEGORIES:Running,Club Event
@@ -134,18 +110,18 @@ BEGIN:VEVENT
 UID:3546163208437038188@strava.com
 DTSTART;TZID=Europe/London:20270103T080000
 DTEND;TZID=Europe/London:20270103T090000
-DTSTAMP:20261230T025138Z
+DTSTAMP:20261230T100139Z
 SUMMARY:Sunday Hills
 DESCRIPTION:Leader: Andy Dingley\n\nStarting at Rosebank Gardens - Intermed
  iate run - around 16km.  Route will vary\, there'll be hills. Andy [Phone N
  umber Redacted]\n\nView on Strava: https://www.strava.com/clubs/208705/grou
  p_events/3546163208437038188\n\nSynced from Strava Club 208705 on Wed\, 30 
- Dec @ 2:51 AM
+ Dec @ 10:01 AM
 X-ALT-DESC;FMTTYPE=text/html:Leader: Andy DingleyStarting at Rosebank Garde
  ns - Intermediate run - around 16km.  Route will vary\, there'll be hills. 
  Andy [Phone Number Redacted]View on Strava: https://www.strava.com/clubs/20
  8705/group_events/3546163208437038188Synced from Strava Club 208705 on: Wed
- \, 30 Dec @ 2:51 AM
+ \, 30 Dec @ 10:01 AM
 LOCATION:Rosebank Gardens\, Wells Road Malvern England WR14 4RQ United Kingdom
 URL:https://www.strava.com/clubs/208705/group_events/3546163208437038188
 CATEGORIES:Running,Club Event
@@ -154,19 +130,20 @@ BEGIN:VEVENT
 UID:3487000889107308686@strava.com
 DTSTART;TZID=Europe/London:20270105T190000
 DTEND;TZID=Europe/London:20270105T200000
-DTSTAMP:20261230T025138Z
+DTSTAMP:20261230T100139Z
 SUMMARY:Tuesday 10
 DESCRIPTION:Leader: Julie Slack\n\nMeet at Waitrose entrance - inside if it
  ’s cold! \n\n\nPace: Easy pace. i.e. steady run but walking up hills as r
  equired.\n\nTime: Approximately 1hr 15m\n\n\nAny questions \nJulie\n[Phone 
  Number Redacted]\n\n\nView on Strava: https://www.strava.com/clubs/208705/g
  roup_events/3487000889107308686\n\nSynced from Strava Club 208705 on Wed\, 
- 30 Dec @ 2:51 AM
+ 30 Dec @ 10:01 AM
 X-ALT-DESC;FMTTYPE=text/html:Leader: Julie SlackMeet at Waitrose entrance -
   inside if it’s cold! Pace: Easy pace. i.e. steady run but walking up hil
  ls as required.Time: Approximately 1hr 15mAny questions Julie[Phone Number 
  Redacted]View on Strava: https://www.strava.com/clubs/208705/group_events/3
- 487000889107308686Synced from Strava Club 208705 on: Wed\, 30 Dec @ 2:51 AM
+ 487000889107308686Synced from Strava Club 208705 on: Wed\, 30 Dec @ 10:01 A
+ M
 LOCATION:Malvern Hills\, England\, United Kingdom
 URL:https://www.strava.com/clubs/208705/group_events/3487000889107308686
 CATEGORIES:Running,Club Event
@@ -175,7 +152,7 @@ BEGIN:VEVENT
 UID:3546904073023710316@strava.com
 DTSTART;TZID=Europe/London:20270105T193000
 DTEND;TZID=Europe/London:20270105T203000
-DTSTAMP:20261230T025138Z
+DTSTAMP:20261230T100139Z
 SUMMARY:The Sugar Rush
 DESCRIPTION:Leader: Robyn Hall\n\nFREE CAKE.....\nGot your attention?? 😬
   \n\nA run from the Morgan\, returning back to there where we will enjoy a 
@@ -183,14 +160,14 @@ DESCRIPTION:Leader: Robyn Hall\n\nFREE CAKE.....\nGot your attention?? 😬
  proximately 5k. Setting off at 19:30\, always aiming to arrive for our Suga
  r Rush between 20:00 & 20:15\n\nLirf: Robyn [Phone Number Redacted]\n\nView
   on Strava: https://www.strava.com/clubs/208705/group_events/35469040730237
- 10316\n\nSynced from Strava Club 208705 on Wed\, 30 Dec @ 2:51 AM
+ 10316\n\nSynced from Strava Club 208705 on Wed\, 30 Dec @ 10:01 AM
 X-ALT-DESC;FMTTYPE=text/html:Leader: Robyn HallFREE CAKE.....Got your atten
  tion?? 😬 A run from the Morgan\, returning back to there where we will e
  njoy a well earned treat. Routes and distance will vary slightly weekly but
   approximately 5k. Setting off at 19:30\, always aiming to arrive for our S
  ugar Rush between 20:00 & 20:15Lirf: Robyn [Phone Number Redacted]View on S
  trava: https://www.strava.com/clubs/208705/group_events/3546904073023710316
- Synced from Strava Club 208705 on: Wed\, 30 Dec @ 2:51 AM
+ Synced from Strava Club 208705 on: Wed\, 30 Dec @ 10:01 AM
 LOCATION:The Morgan
 URL:https://www.strava.com/clubs/208705/group_events/3546904073023710316
 CATEGORIES:Running,Club Event
@@ -199,21 +176,21 @@ BEGIN:VEVENT
 UID:3486320846511681912@strava.com
 DTSTART;TZID=Europe/London:20270108T090000
 DTEND;TZID=Europe/London:20270108T100000
-DTSTAMP:20261230T025138Z
+DTSTAMP:20261230T100139Z
 SUMMARY:10 on Friday
 DESCRIPTION:Leader: Julie Slack\n\nMeet at Waitrose entrance. (Might be ind
  oors if it’s cold!)\n\nLoop North Hill   Up to the Beacon\, down to the W
  yche and lower trails back towards town. \n\nGentle run with walks uphill a
  s needed. \n\n9-10km\nPost run coffee. \nLiRF: Julie S [Phone Number Redact
  ed]\n\nView on Strava: https://www.strava.com/clubs/208705/group_events/348
- 6320846511681912\n\nSynced from Strava Club 208705 on Wed\, 30 Dec @ 2:51 A
- M
+ 6320846511681912\n\nSynced from Strava Club 208705 on Wed\, 30 Dec @ 10:01 
+ AM
 X-ALT-DESC;FMTTYPE=text/html:Leader: Julie SlackMeet at Waitrose entrance. 
  (Might be indoors if it’s cold!)Loop North Hill   Up to the Beacon\, down
   to the Wyche and lower trails back towards town. Gentle run with walks uph
  ill as needed. 9-10kmPost run coffee. LiRF: Julie S [Phone Number Redacted]
  View on Strava: https://www.strava.com/clubs/208705/group_events/3486320846
- 511681912Synced from Strava Club 208705 on: Wed\, 30 Dec @ 2:51 AM
+ 511681912Synced from Strava Club 208705 on: Wed\, 30 Dec @ 10:01 AM
 LOCATION:Back Lane Malvern Hills England WR14 United Kingdom
 URL:https://www.strava.com/clubs/208705/group_events/3486320846511681912
 CATEGORIES:Running,Club Event
@@ -222,7 +199,7 @@ BEGIN:VEVENT
 UID:3533533961595404998@strava.com
 DTSTART;TZID=Europe/London:20270110T110000
 DTEND;TZID=Europe/London:20270110T120000
-DTSTAMP:20261230T025138Z
+DTSTAMP:20261230T100139Z
 SUMMARY:Winter XC Race 4: Malvern College
 DESCRIPTION:Leader: Andrew Elwood\n\nFourth race of the 2026/27 winter XC l
  eague hosted by Malvern Buzzards on Peachfield Common. \n\nThe race is ~10 
@@ -230,14 +207,14 @@ DESCRIPTION:Leader: Andrew Elwood\n\nFourth race of the 2026/27 winter XC l
  y good social set of races. \n\nPlease click in if you intend to race\, and
   enter on Entry Central.\n\nAndrew\n[Phone Number Redacted]\n\nView on Stra
  va: https://www.strava.com/clubs/208705/group_events/3533533961595404998\n\
- nSynced from Strava Club 208705 on Wed\, 30 Dec @ 2:51 AM
+ nSynced from Strava Club 208705 on Wed\, 30 Dec @ 10:01 AM
 X-ALT-DESC;FMTTYPE=text/html:Leader: Andrew ElwoodFourth race of the 2026/2
  7 winter XC league hosted by Malvern Buzzards on Peachfield Common. The rac
  e is ~10 km (6miles) on varying trails / mud. The series promises to provid
  e a really good social set of races. Please click in if you intend to race\
  , and enter on Entry Central.Andrew[Phone Number Redacted]View on Strava: h
  ttps://www.strava.com/clubs/208705/group_events/3533533961595404998Synced f
- rom Strava Club 208705 on: Wed\, 30 Dec @ 2:51 AM
+ rom Strava Club 208705 on: Wed\, 30 Dec @ 10:01 AM
 LOCATION:Malvern College\, Malvern\, England\, United Kingdom
 URL:https://www.strava.com/clubs/208705/group_events/3533533961595404998
 CATEGORIES:Running,Club Event
@@ -246,7 +223,7 @@ BEGIN:VEVENT
 UID:3564584328120493942@strava.com
 DTSTART;TZID=Europe/London:20270112T190000
 DTEND;TZID=Europe/London:20270112T200000
-DTSTAMP:20261230T025138Z
+DTSTAMP:20261230T100139Z
 SUMMARY:Flying Further - Week 1
 DESCRIPTION:Leader: Hannah Thompson\n\nFlying Further - Week 1\n\nThe Flyin
  g Further programme is aimed at runners seeking to increase their distance 
@@ -260,7 +237,7 @@ DESCRIPTION:Leader: Hannah Thompson\n\nFlying Further - Week 1\n\nThe Flyin
   you can no longer make it.\n\nHannah & Julie\n\nHannah: [Phone Number Reda
  cted]\nJulie: [Phone Number Redacted]\n\nView on Strava: https://www.strava
  .com/clubs/208705/group_events/3564584328120493942\n\nSynced from Strava Cl
- ub 208705 on Wed\, 30 Dec @ 2:51 AM
+ ub 208705 on Wed\, 30 Dec @ 10:01 AM
 X-ALT-DESC;FMTTYPE=text/html:Leader: Hannah ThompsonFlying Further - Week 1
  The Flying Further programme is aimed at runners seeking to increase their 
  distance from 5 > 10km. You may be a recent Take Flight graduate or returni
@@ -272,8 +249,8 @@ X-ALT-DESC;FMTTYPE=text/html:Leader: Hannah ThompsonFlying Further - Week 1
   so you can see and be seen. Please remember to click out if you can no lon
  ger make it.Hannah & JulieHannah: [Phone Number Redacted]Julie: [Phone Numb
  er Redacted]View on Strava: https://www.strava.com/clubs/208705/group_event
- s/3564584328120493942Synced from Strava Club 208705 on: Wed\, 30 Dec @ 2:51
-  AM
+ s/3564584328120493942Synced from Strava Club 208705 on: Wed\, 30 Dec @ 10:0
+ 1 AM
 LOCATION:Malvern Hills\, England\, United Kingdom
 URL:https://www.strava.com/clubs/208705/group_events/3564584328120493942
 CATEGORIES:Running,Club Event
@@ -282,7 +259,7 @@ BEGIN:VEVENT
 UID:3564585171818196874@strava.com
 DTSTART;TZID=Europe/London:20270119T190000
 DTEND;TZID=Europe/London:20270119T200000
-DTSTAMP:20261230T025138Z
+DTSTAMP:20261230T100139Z
 SUMMARY:Flying Further - Week 2
 DESCRIPTION:Leader: Hannah Thompson\n\nFlying Further - Week 2\n\nThe Flyin
  g Further programme is aimed at runners seeking to increase their distance 
@@ -296,7 +273,7 @@ DESCRIPTION:Leader: Hannah Thompson\n\nFlying Further - Week 2\n\nThe Flyin
   you can no longer make it.\n\nHannah & Julie\n\nHannah: [Phone Number Reda
  cted]\nJulie: [Phone Number Redacted]\n\nView on Strava: https://www.strava
  .com/clubs/208705/group_events/3564585171818196874\n\nSynced from Strava Cl
- ub 208705 on Wed\, 30 Dec @ 2:51 AM
+ ub 208705 on Wed\, 30 Dec @ 10:01 AM
 X-ALT-DESC;FMTTYPE=text/html:Leader: Hannah ThompsonFlying Further - Week 2
  The Flying Further programme is aimed at runners seeking to increase their 
  distance from 5 > 10km. You may be a recent Take Flight graduate or returni
@@ -308,8 +285,8 @@ X-ALT-DESC;FMTTYPE=text/html:Leader: Hannah ThompsonFlying Further - Week 2
   so you can see and be seen. Please remember to click out if you can no lon
  ger make it.Hannah & JulieHannah: [Phone Number Redacted]Julie: [Phone Numb
  er Redacted]View on Strava: https://www.strava.com/clubs/208705/group_event
- s/3564585171818196874Synced from Strava Club 208705 on: Wed\, 30 Dec @ 2:51
-  AM
+ s/3564585171818196874Synced from Strava Club 208705 on: Wed\, 30 Dec @ 10:0
+ 1 AM
 LOCATION:Malvern Hills\, England\, United Kingdom
 URL:https://www.strava.com/clubs/208705/group_events/3564585171818196874
 CATEGORIES:Running,Club Event
@@ -318,7 +295,7 @@ BEGIN:VEVENT
 UID:3564586061090966390@strava.com
 DTSTART;TZID=Europe/London:20270126T190000
 DTEND;TZID=Europe/London:20270126T200000
-DTSTAMP:20261230T025138Z
+DTSTAMP:20261230T100139Z
 SUMMARY:Flying Further - Week 3
 DESCRIPTION:Leader: Hannah Thompson\n\nFlying Further - Week 3\n\nThe Flyin
  g Further programme is aimed at runners seeking to increase their distance 
@@ -332,7 +309,7 @@ DESCRIPTION:Leader: Hannah Thompson\n\nFlying Further - Week 3\n\nThe Flyin
  se remember to click out if you can no longer make it.\n\nHannah & Julie\n\
  nHannah: [Phone Number Redacted]\nJulie: [Phone Number Redacted]\n\nView on
   Strava: https://www.strava.com/clubs/208705/group_events/35645860610909663
- 90\n\nSynced from Strava Club 208705 on Wed\, 30 Dec @ 2:51 AM
+ 90\n\nSynced from Strava Club 208705 on Wed\, 30 Dec @ 10:01 AM
 X-ALT-DESC;FMTTYPE=text/html:Leader: Hannah ThompsonFlying Further - Week 3
  The Flying Further programme is aimed at runners seeking to increase their 
  distance from 5 > 10km. You may be a recent Take Flight graduate or returni
@@ -345,7 +322,7 @@ X-ALT-DESC;FMTTYPE=text/html:Leader: Hannah ThompsonFlying Further - Week 3
  click out if you can no longer make it.Hannah & JulieHannah: [Phone Number 
  Redacted]Julie: [Phone Number Redacted]View on Strava: https://www.strava.c
  om/clubs/208705/group_events/3564586061090966390Synced from Strava Club 208
- 705 on: Wed\, 30 Dec @ 2:51 AM
+ 705 on: Wed\, 30 Dec @ 10:01 AM
 LOCATION:Malvern Hills\, England\, United Kingdom
 URL:https://www.strava.com/clubs/208705/group_events/3564586061090966390
 CATEGORIES:Running,Club Event
@@ -354,18 +331,18 @@ BEGIN:VEVENT
 UID:3572941152583373376@strava.com
 DTSTART;TZID=Europe/London:20270129T193000
 DTEND;TZID=Europe/London:20270129T203000
-DTSTAMP:20261230T025138Z
+DTSTAMP:20261230T100139Z
 SUMMARY:Curry and Quiz for CRY (PLACEHOLDER) - SOCIAL - NOT A RUN
 DESCRIPTION:Leader: Sim Buzzard\n\nPlaceholder for a charity quiz and curry
   social at the Blue Bell at Ryall.\n\n40 - 50 places expected.\n\nClick in 
  and Sim will be in touch once finalised.\n\nSim [Phone Number Redacted]\n\n
  View on Strava: https://www.strava.com/clubs/208705/group_events/3572941152
- 583373376\n\nSynced from Strava Club 208705 on Wed\, 30 Dec @ 2:51 AM
+ 583373376\n\nSynced from Strava Club 208705 on Wed\, 30 Dec @ 10:01 AM
 X-ALT-DESC;FMTTYPE=text/html:Leader: Sim BuzzardPlaceholder for a charity q
  uiz and curry social at the Blue Bell at Ryall.40 - 50 places expected.Clic
  k in and Sim will be in touch once finalised.Sim [Phone Number Redacted]Vie
  w on Strava: https://www.strava.com/clubs/208705/group_events/3572941152583
- 373376Synced from Strava Club 208705 on: Wed\, 30 Dec @ 2:51 AM
+ 373376Synced from Strava Club 208705 on: Wed\, 30 Dec @ 10:01 AM
 LOCATION:Ryall Road\, Ripple\, Malvern Hills\, England\, United Kingdom
 URL:https://www.strava.com/clubs/208705/group_events/3572941152583373376
 CATEGORIES:Running,Club Event
@@ -374,7 +351,7 @@ BEGIN:VEVENT
 UID:3564586936648043254@strava.com
 DTSTART;TZID=Europe/London:20270202T190000
 DTEND;TZID=Europe/London:20270202T200000
-DTSTAMP:20261230T025138Z
+DTSTAMP:20261230T100139Z
 SUMMARY:Flying Further - Week 4
 DESCRIPTION:Leader: Hannah Thompson\n\nFlying Further - Week 4\n\nThe Flyin
  g Further programme is aimed at runners seeking to increase their distance 
@@ -388,7 +365,7 @@ DESCRIPTION:Leader: Hannah Thompson\n\nFlying Further - Week 4\n\nThe Flyin
  ck out if you can no longer make it.\n\nHannah & Julie\n\nHannah: [Phone Nu
  mber Redacted]\nJulie: [Phone Number Redacted]\n\nView on Strava: https://w
  ww.strava.com/clubs/208705/group_events/3564586936648043254\n\nSynced from 
- Strava Club 208705 on Wed\, 30 Dec @ 2:51 AM
+ Strava Club 208705 on Wed\, 30 Dec @ 10:01 AM
 X-ALT-DESC;FMTTYPE=text/html:Leader: Hannah ThompsonFlying Further - Week 4
  The Flying Further programme is aimed at runners seeking to increase their 
  distance from 5 > 10km. You may be a recent Take Flight graduate or returni
@@ -401,7 +378,7 @@ X-ALT-DESC;FMTTYPE=text/html:Leader: Hannah ThompsonFlying Further - Week 4
  an no longer make it.Hannah & JulieHannah: [Phone Number Redacted]Julie: [P
  hone Number Redacted]View on Strava: https://www.strava.com/clubs/208705/gr
  oup_events/3564586936648043254Synced from Strava Club 208705 on: Wed\, 30 D
- ec @ 2:51 AM
+ ec @ 10:01 AM
 LOCATION:Malvern Hills\, England\, United Kingdom
 URL:https://www.strava.com/clubs/208705/group_events/3564586936648043254
 CATEGORIES:Running,Club Event
@@ -410,7 +387,7 @@ BEGIN:VEVENT
 UID:3533534424273557190@strava.com
 DTSTART;TZID=Europe/London:20270207T110000
 DTEND;TZID=Europe/London:20270207T120000
-DTSTAMP:20261230T025138Z
+DTSTAMP:20261230T100139Z
 SUMMARY:Winter XC Race 5: Rotherwas
 DESCRIPTION:Leader: Andrew Elwood\n\nFinal race in the 2026/27 HBXC winter 
  league hosted by Hereford Tri Club at Rotherwas. Presentations will follow 
@@ -418,14 +395,14 @@ DESCRIPTION:Leader: Andrew Elwood\n\nFinal race in the 2026/27 HBXC winter
  l. Please see the whatsapp post for more details. \n\nAndrew\n[Phone Number
   Redacted]\n\nView on Strava: https://www.strava.com/clubs/208705/group_eve
  nts/3533534424273557190\n\nSynced from Strava Club 208705 on Wed\, 30 Dec @
-  2:51 AM
+  10:01 AM
 X-ALT-DESC;FMTTYPE=text/html:Leader: Andrew ElwoodFinal race in the 2026/27
   HBXC winter league hosted by Hereford Tri Club at Rotherwas. Presentations
   will follow this event.Please click in if you want to run and enter on ent
  ry central. Please see the whatsapp post for more details. Andrew[Phone Num
  ber Redacted]View on Strava: https://www.strava.com/clubs/208705/group_even
- ts/3533534424273557190Synced from Strava Club 208705 on: Wed\, 30 Dec @ 2:5
- 1 AM
+ ts/3533534424273557190Synced from Strava Club 208705 on: Wed\, 30 Dec @ 10:
+ 01 AM
 LOCATION:Rotherwas Industrial Estate\, Lower Bullingham\, England\, United Kingdom
 URL:https://www.strava.com/clubs/208705/group_events/3533534424273557190
 CATEGORIES:Running,Club Event
@@ -434,7 +411,7 @@ BEGIN:VEVENT
 UID:3564588000038189962@strava.com
 DTSTART;TZID=Europe/London:20270209T190000
 DTEND;TZID=Europe/London:20270209T200000
-DTSTAMP:20261230T025138Z
+DTSTAMP:20261230T100139Z
 SUMMARY:Flying Further - Week 5
 DESCRIPTION:Leader: Hannah Thompson\n\nFlying Further - Week 5\n\nThe Flyin
  g Further programme is aimed at runners seeking to increase their distance 
@@ -448,7 +425,7 @@ DESCRIPTION:Leader: Hannah Thompson\n\nFlying Further - Week 5\n\nThe Flyin
  en. \n\nPlease remember to click out if you can no longer make it.\n\nHanna
  h & Julie\n\nHannah: [Phone Number Redacted]\nJulie: [Phone Number Redacted
  ]\n\nView on Strava: https://www.strava.com/clubs/208705/group_events/35645
- 88000038189962\n\nSynced from Strava Club 208705 on Wed\, 30 Dec @ 2:51 AM
+ 88000038189962\n\nSynced from Strava Club 208705 on Wed\, 30 Dec @ 10:01 AM
 X-ALT-DESC;FMTTYPE=text/html:Leader: Hannah ThompsonFlying Further - Week 5
  The Flying Further programme is aimed at runners seeking to increase their 
  distance from 5 > 10km. You may be a recent Take Flight graduate or returni
@@ -461,7 +438,7 @@ X-ALT-DESC;FMTTYPE=text/html:Leader: Hannah ThompsonFlying Further - Week 5
  remember to click out if you can no longer make it.Hannah & JulieHannah: [P
  hone Number Redacted]Julie: [Phone Number Redacted]View on Strava: https://
  www.strava.com/clubs/208705/group_events/3564588000038189962Synced from Str
- ava Club 208705 on: Wed\, 30 Dec @ 2:51 AM
+ ava Club 208705 on: Wed\, 30 Dec @ 10:01 AM
 LOCATION:Malvern Hills\, England\, United Kingdom
 URL:https://www.strava.com/clubs/208705/group_events/3564588000038189962
 CATEGORIES:Running,Club Event
@@ -470,7 +447,7 @@ BEGIN:VEVENT
 UID:3572943685486503230@strava.com
 DTSTART;TZID=Europe/London:20270212T193000
 DTEND;TZID=Europe/London:20270212T203000
-DTSTAMP:20261230T025138Z
+DTSTAMP:20261230T100139Z
 SUMMARY:Annual General Meeting 2027 & social event (NOT A RUN) 
 DESCRIPTION:Leader: Sim Buzzard\n\nStrava event for the 2027 AGM (followed 
  by social events) at the Madresfield Club. Usual format of some "business" 
@@ -479,7 +456,7 @@ DESCRIPTION:Leader: Sim Buzzard\n\nStrava event for the 2027 AGM (followed
   will have a number of social events as well\, to make it a jolly. Thanks.\
  n\nSim Buzzard\nClub Chair (until 12 Feb)\n[Phone Number Redacted]\n\nView 
  on Strava: https://www.strava.com/clubs/208705/group_events/357294368548650
- 3230\n\nSynced from Strava Club 208705 on Wed\, 30 Dec @ 2:51 AM
+ 3230\n\nSynced from Strava Club 208705 on Wed\, 30 Dec @ 10:01 AM
 X-ALT-DESC;FMTTYPE=text/html:Leader: Sim BuzzardStrava event for the 2027 A
  GM (followed by social events) at the Madresfield Club. Usual format of som
  e "business" looking back at our achievements over the last years\, looking
@@ -487,7 +464,7 @@ X-ALT-DESC;FMTTYPE=text/html:Leader: Sim BuzzardStrava event for the 2027 A
  sition.We will have a number of social events as well\, to make it a jolly.
   Thanks.Sim BuzzardClub Chair (until 12 Feb)[Phone Number Redacted]View on 
  Strava: https://www.strava.com/clubs/208705/group_events/357294368548650323
- 0Synced from Strava Club 208705 on: Wed\, 30 Dec @ 2:51 AM
+ 0Synced from Strava Club 208705 on: Wed\, 30 Dec @ 10:01 AM
 LOCATION:Madresfield\, Malvern Hills\, England\, United Kingdom
 URL:https://www.strava.com/clubs/208705/group_events/3572943685486503230
 CATEGORIES:Running,Club Event
@@ -496,7 +473,7 @@ BEGIN:VEVENT
 UID:3564588516193055872@strava.com
 DTSTART;TZID=Europe/London:20270216T190000
 DTEND;TZID=Europe/London:20270216T200000
-DTSTAMP:20261230T025138Z
+DTSTAMP:20261230T100139Z
 SUMMARY:Flying Further - Week 6
 DESCRIPTION:Leader: Hannah Thompson\n\nFlying Further - Week 6\n\nThe Flyin
  g Further programme is aimed at runners seeking to increase their distance 
@@ -510,7 +487,7 @@ DESCRIPTION:Leader: Hannah Thompson\n\nFlying Further - Week 6\n\nThe Flyin
  t if you can no longer make it.\n\nHannah & Julie\n\nHannah: [Phone Number 
  Redacted]\nJulie: [Phone Number Redacted]\n\nView on Strava: https://www.st
  rava.com/clubs/208705/group_events/3564588516193055872\n\nSynced from Strav
- a Club 208705 on Wed\, 30 Dec @ 2:51 AM
+ a Club 208705 on Wed\, 30 Dec @ 10:01 AM
 X-ALT-DESC;FMTTYPE=text/html:Leader: Hannah ThompsonFlying Further - Week 6
  The Flying Further programme is aimed at runners seeking to increase their 
  distance from 5 > 10km. You may be a recent Take Flight graduate or returni
@@ -523,7 +500,7 @@ X-ALT-DESC;FMTTYPE=text/html:Leader: Hannah ThompsonFlying Further - Week 6
   longer make it.Hannah & JulieHannah: [Phone Number Redacted]Julie: [Phone 
  Number Redacted]View on Strava: https://www.strava.com/clubs/208705/group_e
  vents/3564588516193055872Synced from Strava Club 208705 on: Wed\, 30 Dec @ 
- 2:51 AM
+ 10:01 AM
 LOCATION:Malvern Hills\, England\, United Kingdom
 URL:https://www.strava.com/clubs/208705/group_events/3564588516193055872
 CATEGORIES:Running,Club Event
@@ -532,7 +509,7 @@ BEGIN:VEVENT
 UID:3568254995908738914@strava.com
 DTSTART;TZID=Europe/London:20270220T140000
 DTEND;TZID=Europe/London:20270220T150000
-DTSTAMP:20261230T025138Z
+DTSTAMP:20261230T100139Z
 SUMMARY:National Cross Country 2027
 DESCRIPTION:Leader: Andrew Kenchington\n\nThe English National Cross Countr
  y is to be held at Thoresby Estate near Newark\, Nottinghamshire on 20th Fe
@@ -554,7 +531,7 @@ DESCRIPTION:Leader: Andrew Kenchington\n\nThe English National Cross Countr
  hills - love these historic reports: \nhttps://national.crosscountrychampio
  nship.uk/html/reportCC19073S.htm\n\nView on Strava: https://www.strava.com/
  clubs/208705/group_events/3568254995908738914\n\nSynced from Strava Club 20
- 8705 on Wed\, 30 Dec @ 2:51 AM
+ 8705 on Wed\, 30 Dec @ 10:01 AM
 X-ALT-DESC;FMTTYPE=text/html:Leader: Andrew KenchingtonThe English National
   Cross Country is to be held at Thoresby Estate near Newark\, Nottinghamshi
  re on 20th February 2027 (Midlands AAA are staging this event so it is a re
@@ -575,7 +552,7 @@ X-ALT-DESC;FMTTYPE=text/html:Leader: Andrew KenchingtonThe English National
   love these historic reports: https://national.crosscountrychampionship.uk/
  html/reportCC19073S.htmView on Strava: https://www.strava.com/clubs/208705/
  group_events/3568254995908738914Synced from Strava Club 208705 on: Wed\, 30
-  Dec @ 2:51 AM
+  Dec @ 10:01 AM
 LOCATION:Thoresby Park
 URL:https://www.strava.com/clubs/208705/group_events/3568254995908738914
 CATEGORIES:Running,Club Event
@@ -584,7 +561,7 @@ BEGIN:VEVENT
 UID:3564589083183946614@strava.com
 DTSTART;TZID=Europe/London:20270223T190000
 DTEND;TZID=Europe/London:20270223T200000
-DTSTAMP:20261230T025138Z
+DTSTAMP:20261230T100139Z
 SUMMARY:Flying Further - Week 7
 DESCRIPTION:Leader: Hannah Thompson\n\nFlying Further - Week 7\n\nThe Flyin
  g Further programme is aimed at runners seeking to increase their distance 
@@ -598,7 +575,7 @@ DESCRIPTION:Leader: Hannah Thompson\n\nFlying Further - Week 7\n\nThe Flyin
  f you can no longer make it.\n\nHannah & Julie\n\nHannah: [Phone Number Red
  acted]\nJulie: [Phone Number Redacted]\n\nView on Strava: https://www.strav
  a.com/clubs/208705/group_events/3564589083183946614\n\nSynced from Strava C
- lub 208705 on Wed\, 30 Dec @ 2:51 AM
+ lub 208705 on Wed\, 30 Dec @ 10:01 AM
 X-ALT-DESC;FMTTYPE=text/html:Leader: Hannah ThompsonFlying Further - Week 7
  The Flying Further programme is aimed at runners seeking to increase their 
  distance from 5 > 10km. You may be a recent Take Flight graduate or returni
@@ -610,8 +587,8 @@ X-ALT-DESC;FMTTYPE=text/html:Leader: Hannah ThompsonFlying Further - Week 7
  d so you can see and be seen. Please remember to click out if you can no lo
  nger make it.Hannah & JulieHannah: [Phone Number Redacted]Julie: [Phone Num
  ber Redacted]View on Strava: https://www.strava.com/clubs/208705/group_even
- ts/3564589083183946614Synced from Strava Club 208705 on: Wed\, 30 Dec @ 2:5
- 1 AM
+ ts/3564589083183946614Synced from Strava Club 208705 on: Wed\, 30 Dec @ 10:
+ 01 AM
 LOCATION:Malvern Hills\, England\, United Kingdom
 URL:https://www.strava.com/clubs/208705/group_events/3564589083183946614
 CATEGORIES:Running,Club Event
